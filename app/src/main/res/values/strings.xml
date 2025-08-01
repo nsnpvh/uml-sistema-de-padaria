@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lista de Tarefas</string>
+    
+    <!-- Prioridades -->
+    <string-array name="priority_options">
+        <item>ALTA</item>
+        <item>MÉDIA</item>
+        <item>BAIXA</item>
+    </string-array>
+    
+    <string-array name="priority_values">
+        <item>HIGH</item>
+        <item>MEDIUM</item>
+        <item>LOW</item>
+    </string-array>
+    
+    <!-- Mensagens -->
+    <string name="task_added_success">Tarefa adicionada com sucesso!</string>
+    <string name="task_updated_success">Tarefa atualizada com sucesso!</string>
+    <string name="task_deleted_success">Tarefa excluída com sucesso!</string>
+    <string name="task_title_required">Título da tarefa é obrigatório</string>
+    <string name="confirm_delete_task">Deseja realmente excluir esta tarefa?</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+    <string name="edit_task">Editar Tarefa</string>
+    <string name="update">Atualizar</string>
+    <string name="cancel">Cancelar</string>
+</resources>
